@@ -1,3 +1,6 @@
+> [!Important]
+> **The NEORV32 FreeRTOS port been integrated into the main [NEORV32 repository](https://github.com/stnolting/neorv32/pull/1694).**
+
 # FreeRTOS on NEORV32
 
 [![neorv32-freertos](https://img.shields.io/github/actions/workflow/status/stnolting/neorv32-freertos/main.yml?branch=main&longCache=true&style=flat-square&label=neorv32-freertos%20sim&logo=Github%20Actions&logoColor=fff)](https://github.com/stnolting/neorv32-freertos/actions/workflows/main.yml)
